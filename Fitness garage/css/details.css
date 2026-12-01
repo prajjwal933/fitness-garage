@@ -1,7 +1,0 @@
-.proof-strip{grid-template-columns:repeat(4,1fr);gap:0}.proof-strip>div{border-right:1px solid #41403e}.proof-strip>div:last-child{border:0}.proof-strip>div>b{font-size:29px;min-width:48px}.proof-strip>div>span{font-size:7px}
-.main-nav>a.current{color:#fff}
-.gallery-item.filter-in{animation:filter-in .32s var(--ease) both}
-.gallery-item:focus-visible,.button:focus-visible,.text-link:focus-visible,.plan-button:focus-visible,.main-nav a:focus-visible,.gallery-filters button:focus-visible,.menu-toggle:focus-visible,.intro-skip:focus-visible,.lightbox-close:focus-visible,.back-to-top:focus-visible{outline:2px solid var(--red);outline-offset:3px}
-@keyframes filter-in{from{opacity:0;transform:scale(.97)}to{opacity:1;transform:scale(1)}}
-@media(max-width:820px){.proof-strip{grid-template-columns:repeat(4,1fr);padding:22px 4%}.proof-strip>div{padding:0 8px;gap:8px}.proof-strip>div>b{font-size:23px;min-width:38px}.proof-strip>div>span{font-size:6px}}
-@media(max-width:600px){.proof-strip{padding:17px 3%}.proof-strip>div{padding:0 4px;gap:5px}.proof-strip>div>b{font-size:18px;min-width:30px}.proof-strip>div>span{font-size:5px;letter-spacing:.35px}}
